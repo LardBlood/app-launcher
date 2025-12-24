@@ -1,0 +1,11 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Local Settings
+launcher_settings.json
+.qtcreator/
+
+# Output Binaries
+*.exe
